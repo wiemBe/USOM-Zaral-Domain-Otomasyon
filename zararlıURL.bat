@@ -1,5 +1,5 @@
 @echo off
-cd /d "C:\Users\bayef\Documents\Dev\USOMzararlı"
+cd /d "PATH"
 
 :loop
 echo indirme baslatiliyor %date% %time%

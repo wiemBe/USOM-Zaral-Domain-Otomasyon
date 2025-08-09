@@ -1,5 +1,5 @@
 #!/bin/bash
-cd "/c/Users/bayef/Documents/Dev/USOMzararlı"
+cd "PATH"
 
 while true; do
     echo "İndirme başlatılıyor $(date '+%Y-%m-%d %H:%M:%S')"
